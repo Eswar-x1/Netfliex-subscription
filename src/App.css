@@ -1,0 +1,76 @@
+/* App.css */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #141414;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+.dashboard {
+  background: #1f1f1f;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  text-align: center;
+  margin-bottom: 20px;
+  width: 350px;
+}
+
+.dashboard h1 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #e50914; /* Netflix red */
+}
+
+.dashboard h2 {
+  font-size: 1.2rem;
+  margin: 8px 0;
+}
+
+.messages {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.messages h3 {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #b3b3b3;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #f6121d;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
